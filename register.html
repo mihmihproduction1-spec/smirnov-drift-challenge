@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Driver entry form | Smirnov Drift Challenge</title>
+<meta name="description" content="Driver entry form: contacts, car and car number.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Smirnov Drift Challenge"><meta property="og:title" content="Driver entry form | Smirnov Drift Challenge"><meta property="og:description" content="Driver entry form: contacts, car and car number."><link rel="canonical" href="https://mihmihproduction1-spec.github.io/smirnov-drift-challenge/register.html"><link rel="alternate" hreflang="en" href="https://mihmihproduction1-spec.github.io/smirnov-drift-challenge/register.html"><link rel="alternate" hreflang="ru" href="https://mihmihproduction1-spec.github.io/smirnov-drift-challenge/ru/register.html"><link rel="alternate" hreflang="el" href="https://mihmihproduction1-spec.github.io/smirnov-drift-challenge/el/register.html"><link rel="alternate" hreflang="x-default" href="https://mihmihproduction1-spec.github.io/smirnov-drift-challenge/register.html"><meta property="og:url" content="https://mihmihproduction1-spec.github.io/smirnov-drift-challenge/register.html"><meta property="og:image" content="https://mihmihproduction1-spec.github.io/smirnov-drift-challenge/assets/img/share.jpg">
+<meta name="theme-color" content="#04060c">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-api="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap top-in">
+<a class="brand" href="index.html"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Smirnov Drift Challenge</a>
+<nav class="nav" aria-label="Site sections"><a href="track.html">Track</a><a href="pilot.html">Drivers</a><a href="rules.html">Rules</a><a href="tech.html">Tech rules</a><a href="schedule.html">Schedule</a><a href="pilots.html" aria-current="true">Entry list</a><a href="crew.html">Crew</a></nav>
+<nav class="lang" aria-label="Language"><a href="register.html" hreflang="en" lang="en" title="English" aria-label="English" aria-current="true"><span>EN</span></a><a href="ru/register.html" hreflang="ru" lang="ru" title="Русский" aria-label="Русский"><span>RU</span></a><a href="el/register.html" hreflang="el" lang="el" title="Ελληνικά" aria-label="Ελληνικά"><span>ΕΛ</span></a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<header class="page-head"><h1>Driver entry form</h1><p class="lead">Fill in the form: it takes two minutes. Your place is confirmed once the 100 euro entry fee is paid.</p></header>
+<div class="doc-grid">
+<aside class="side"><h2>How entry works</h2>
+<ol class="steps">
+ <li><b>Entry form</b>You fill in the form and appear in the entry list straight away.</li>
+ <li><b>Entry fee</b>The organiser messages you on Telegram with the payment details. You pay 100 euro and your place is confirmed.</li>
+ <li><b>Drivers' group</b>You get a link to the Telegram group. Everything from then on goes through it.</li>
+</ol>
+<p class="count" data-count hidden><a href="pilots.html"></a></p></aside>
+<article class="prose">
+<div class="box warn"><p>Entries are not open yet. You can look at the form, but nothing will be sent.</p></div>
+<div class="box warn" data-full hidden></div>
+<div class="box warn" data-closed hidden><p>Entries are closed. See who is in: <a href="pilots.html">the entry list</a>.</p></div>
+<form id="entry" class="form" novalidate>
+ <div role="group" aria-labelledby="g-pilot">
+  <h2 id="g-pilot">Driver</h2>
+  <div class="f2">
+   <div class="f"><label for="f-first">First name</label><input id="f-first" name="first" type="text" required autocomplete="given-name" maxlength="40" aria-describedby="e-first"><p class="err" id="e-first" hidden></p></div>
+   <div class="f"><label for="f-last">Last name</label><input id="f-last" name="last" type="text" required autocomplete="family-name" maxlength="40" aria-describedby="h-last e-last"><p class="hint" id="h-last">This is how you appear in the entry list and on the live stream.</p><p class="err" id="e-last" hidden></p></div>
+  </div>
+  <div class="f2">
+   <div class="f"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" required placeholder="+357 99 123456" autocomplete="tel" maxlength="30" aria-describedby="h-phone e-phone"><p class="hint" id="h-phone">With the country code.</p><p class="err" id="e-phone" hidden></p></div>
+   <div class="f"><label for="f-tg">Telegram username</label><input id="f-tg" name="tg" type="text" required placeholder="@username" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="60" aria-describedby="h-tg e-tg"><p class="hint" id="h-tg">Everything goes through Telegram: the schedule, the start queue, the results.</p><p class="err" id="e-tg" hidden></p></div>
+  </div>
+  <div class="f2">
+   <div class="f"><label for="f-mail">Email <span class="opt">optional</span></label><input id="f-mail" name="mail" type="email" autocomplete="email" maxlength="80" aria-describedby="e-mail"><p class="err" id="e-mail" hidden></p></div>
+   <div class="f"><label for="f-ig">Instagram <span class="opt">optional</span></label><input id="f-ig" name="ig" type="text" placeholder="@username" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" aria-describedby="h-ig e-ig"><p class="hint" id="h-ig">So we can tag you in posts.</p><p class="err" id="e-ig" hidden></p></div>
+  </div>
+  <div class="f"><label for="f-city">City <span class="opt">optional</span></label><input id="f-city" name="city" type="text" autocomplete="address-level2" maxlength="40" aria-describedby="e-city"><p class="err" id="e-city" hidden></p></div>
+ </div>
+ <div role="group" aria-labelledby="g-car">
+  <h2 id="g-car">Car</h2>
+  <div class="f"><label for="f-car">Make and model</label><input id="f-car" name="car" type="text" required placeholder="BMW E36 328i" maxlength="60" aria-describedby="e-car"><p class="err" id="e-car" hidden></p></div>
+  <div class="f2">
+   <div class="f"><label for="f-hp">Horsepower</label><input id="f-hp" name="hp" type="text" required placeholder="250" inputmode="numeric" autocomplete="off" maxlength="4" aria-describedby="e-hp"><p class="err" id="e-hp" hidden></p></div>
+   <div class="f"><label for="f-num">Car number</label><input id="f-num" name="num" type="text" required placeholder="27" inputmode="numeric" autocomplete="off" maxlength="3" aria-describedby="h-num e-num"><p class="hint" id="h-num">From 1 to 999.</p><p class="err" id="e-num" hidden></p></div>
+  </div>
+  <div class="f"><label for="f-photo">Photo of the car <span class="opt">optional</span></label><input id="f-photo" name="photo" type="file" accept="image/*" aria-describedby="h-photo e-photo"><p class="hint" id="h-photo">For the live stream and announcements. You can send it later on Telegram.</p><p class="err" id="e-photo" hidden></p></div>
+  <div class="f"><label for="f-note">Comment <span class="opt">optional</span></label><textarea id="f-note" name="note" rows="3" maxlength="500" aria-describedby="e-note"></textarea><p class="err" id="e-note" hidden></p></div>
+ </div>
+ <div role="group" aria-labelledby="g-ok">
+  <h2 id="g-ok">Confirmations</h2>
+  <div class="ck"><input type="checkbox" id="f-adult" name="adult" aria-describedby="e-adult"><label for="f-adult">I am 18 or older.</label><p class="err" id="e-adult" hidden></p></div>
+  <div class="ck"><input type="checkbox" id="f-rules" name="rules" aria-describedby="e-rules"><label for="f-rules">I have read the <a href="rules.html">rules</a> and the <a href="tech.html">car requirements</a>.</label><p class="err" id="e-rules" hidden></p></div>
+  <div class="ck"><input type="checkbox" id="f-list" name="list" aria-describedby="e-list"><label for="f-list">I agree that my name, car and number appear in the public entry list and on the live stream.</label><p class="err" id="e-list" hidden></p></div>
+ </div>
+ <div class="trap" aria-hidden="true"><label for="f-site">Website</label><input id="f-site" name="site" type="text" tabindex="-1" autocomplete="off"></div>
+ <p class="privacy">Your phone, Telegram, email and comment are seen only by the organiser and used only to contact you about the event.</p>
+ <p class="cta"><button class="btn btn-b" type="submit"><span>Send entry</span></button></p>
+ <p class="form-status" role="status"></p>
+</form>
+<div class="box done" data-done hidden tabindex="-1">
+ <h2>Entry sent</h2>
+ <p data-done-text></p>
+ <p>Next, the organiser will message you on Telegram with the payment details for the entry fee.</p>
+ <p><a class="more" href="pilots.html">See the entry list</a></p>
+</div>
+</article>
+</div></div></main>
+<footer class="foot"><div class="wrap foot-in">
+<div><a class="brand" href="index.html"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Smirnov Drift Challenge</a><p>Run by the Smirnov's Drift Academy drift school.</p><p>Achna Speedway, Dasaki Achnas, Cyprus</p></div>
+<ul><li><a href="index.html">Home</a></li><li><a href="track.html">Track</a></li><li><a href="pilot.html">Drivers</a></li><li><a href="rules.html">Rules</a></li><li><a href="tech.html">Tech rules</a></li><li><a href="schedule.html">Schedule</a></li><li><a href="pilots.html">Entry list</a></li><li><a href="crew.html">Crew</a></li></ul>
+</div></footer>
+<script src="assets/site.js" defer></script>
+<script src="assets/entry.js" defer></script>
+</body>
+</html>
