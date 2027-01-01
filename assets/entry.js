@@ -245,11 +245,15 @@
     var d = read(), first = showErrors(check(d));
     if (first) { say(T.fix, true); first.focus(); return; }
     if (!api) { say(T.preview, true); return; }
-    var file = field('photo').files && field('photo').files[0], photoLost = false;
+    var pick = function (id) { var f = field(id); return f && f.files && f.files[0]; };
+    var carFile = pick('photo'), faceFile = pick('face'), photoLost = false;
     busy = true; btn.disabled = true; say(T.sending);
-    photoData(file).then(function (photo) {
-      photoLost = !!file && !photo;
-      d.photo = photo;
+    // Два фото готовятся по очереди, чтобы слабому телефону хватило памяти.
+    photoData(carFile).then(function (car) {
+      return photoData(faceFile).then(function (face) { return [car, face]; });
+    }).then(function (p) {
+      photoLost = (!!carFile && !p[0]) || (!!faceFile && !p[1]);
+      d.photo = p[0]; d.face = p[1];   // photo: машина, face: пилот
       // Тело уходит простым текстом: так браузер не шлёт предварительный запрос, который Apps Script не принимает.
       return fetch(api, { method: 'POST', body: JSON.stringify(d) });
     }).then(function (r) {
